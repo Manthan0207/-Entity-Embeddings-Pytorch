@@ -88,14 +88,6 @@ You can easily modify:
 - Network architecture (hidden layers, activation functions)
 - Training parameters (learning rate, epochs)
 
-## 📚 Educational Value
-
-This project is perfect for learning:
-- PyTorch fundamentals
-- Embedding layers in neural networks
-- Categorical feature engineering
-- Model visualization techniques
-- Synthetic data generation
 
 ## 🤝 Contributing
 
@@ -105,10 +97,7 @@ Feel free to fork this project and experiment with:
 - Real-world datasets
 - Additional features (weather, time of day, etc.)
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
----
 
 **Happy Learning! 🎓**
+
